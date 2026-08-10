@@ -1,4 +1,9 @@
 # FoodieHub - Online Food Ordering System
+© 2026 Harish N. All rights reserved.
+
+This project is published for portfolio and educational purposes.
+Unauthorized copying, modification, redistribution, or commercial use
+of the source code is not permitted without permission.
 
 FoodieHub is a full-featured web application for online food ordering built with PHP, MySQL, HTML5, CSS3, and JavaScript.
 
